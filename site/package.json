@@ -31,7 +31,7 @@
         "sortablejs": "^1.15.7",
         "video.js": "^8.24.1",
         "videojs-offset": "^2.1.3",
-        "vite": "^8.3.3",
+        "vite": "^8.3.7",
         "vite-plugin-static-copy": "^4.1.1"
     },
     "type": "module"

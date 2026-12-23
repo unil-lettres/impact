@@ -14,7 +14,7 @@
         "@uppy/react": "^6.0.0",
         "@uppy/xhr-upload": "^6.0.1",
         "@vitejs/plugin-react": "^6.1.2",
-        "axios": "^1.20.0",
+        "axios": "^1.21.0",
         "bootstrap": "^5.3.8",
         "ckeditor5": "^49.0.0",
         "date-fns": "^4.4.0",
